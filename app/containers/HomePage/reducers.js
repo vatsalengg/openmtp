@@ -124,12 +124,12 @@ export const initialState = {
         icon: faPlug,
       },
       paypal: {
-        enabled: true,
+        enabled: false,
         label: supportUsingPayPal,
         icon: faPaypal,
       },
       buyMeACoffee: {
-        enabled: true,
+        enabled: false,
         label: buyMeACoffeeText,
         image: 'toolbar/buymeacoffee.png',
         icon: null,
