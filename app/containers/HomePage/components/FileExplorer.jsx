@@ -124,7 +124,7 @@ let multipleSelectDirection = null;
 
 const supportBtnsList = [
   {
-    enabled: true,
+    enabled: false,
     label: buyMeACoffeeText,
     url: BUY_ME_A_COFFEE_URL,
     image: 'FileExplorer/buymeacoffee-button.png',
@@ -133,7 +133,7 @@ const supportBtnsList = [
     name: 'buymeacoffee',
   },
   {
-    enabled: true,
+    enabled: false,
     label: supportUsingPayPal,
     image: 'FileExplorer/paypal-logo.png',
     icon: null,
